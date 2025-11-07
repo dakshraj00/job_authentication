@@ -1,0 +1,10 @@
+.env
+venv
+_pycache_/
+*.pyc
+.streamlit/
+.vscode/
+Database/
+*.pdf
+*.docx
+*.txt
